@@ -13,7 +13,7 @@ tugas kalian adalah membuat fitur jika user click data pada tabel maka chart aka
 
 - Barchart: Menampilkan berapa banyak nilai A,A-,B+,...
 - Barchart: Menampilkan berapa banyak nilai A,A-,B+,...
-- linechart: -
+- Areachart: -
 
 <img src="img/state1.png">
 
@@ -23,7 +23,7 @@ tugas kalian adalah membuat fitur jika user click data pada tabel maka chart aka
 
 - Barchart: Menampilkan berapa banyak nilai A,A-,B+,... 
 - Barchart: Menampilkan berapa banyak nilai A,A-,B+,...
-- linechart: Menampilkan nilai mean per-angkatan
+- Areachart: Menampilkan nilai mean per-angkatan
 <img src="img/state2.png">
 
 ### Ketentuan:
@@ -42,7 +42,7 @@ tugas kalian adalah membuat fitur jika user click data pada tabel maka chart aka
             <td>20%</td>
         </tr>
         <tr>
-            <td>Linechart Matakuliah</td>
+            <td>Areachart Matakuliah</td>
             <td>20%</td>
         </tr>
         <tr>
